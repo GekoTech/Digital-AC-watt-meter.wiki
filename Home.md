@@ -52,5 +52,13 @@ Calculated RMS and power values are displayed on the LCD.
 <img src="https://github.com/GekoTech/Digital-AC-watt-meter/blob/master/Images/Wiki/Danger%20sign.jpg" alt="Warnning" style="height: 2px;"/>
 **WARNING: Using this wattmeter to measure on the mains grid or high voltage sources may kill you if you don’t know what you are doing!**
 
-**Main schematic:**
+**Schematics:**
 ![Main schematic](https://github.com/GekoTech/Digital-AC-watt-meter/blob/master/Schematics/Main%20schematic.jpg) 
+![Main schematic](https://github.com/GekoTech/Digital-AC-watt-meter/blob/master/Schematics/ATmega%20328P.jpg)
+![Main schematic](https://github.com/GekoTech/Digital-AC-watt-meter/blob/master/Schematics/ICSP.jpg)
+![Main schematic](https://github.com/GekoTech/Digital-AC-watt-meter/blob/master/Schematics/Auto%20-%20voltage%20selection%20circuit.jpg)
+![Main schematic](https://github.com/GekoTech/Digital-AC-watt-meter/blob/master/Schematics/ATmega%20328P%20LCD.jpg)
+![Main schematic](https://github.com/GekoTech/Digital-AC-watt-meter/blob/master/Schematics/LCD.jpg)
+![Main schematic](https://github.com/GekoTech/Digital-AC-watt-meter/blob/master/Schematics/ICSP2.jpg)
+![Main schematic](https://github.com/GekoTech/Digital-AC-watt-meter/blob/master/Schematics/Jumper%20connections.jpg)
+![Main schematic](https://github.com/GekoTech/Digital-AC-watt-meter/blob/master/Schematics/Arduino%20UNO%20connectors.jpg)
