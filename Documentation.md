@@ -1,7 +1,7 @@
 # Digital AC Watt Meter for Education and Experimental Purposes
 
 ## Overview:
-	General description:
+**General description:**
 *  This Digital AC Watt Meter is engineered for people who are curious about the energy consumed by home appliances such as TV’s, PC’s or even such small things like mobile phones which are connected to 230V/50Hz main network via charger.
 * 	It is very easy to understand because it is made on very commonly used Arduino UNO board which is based on ATmega328P microcontroller. Actually the board has two ATmega328P ICs one is used for measurements and display and other is meant for your application.
 * 	It can be used to determine and calculate all kinds of main electrical network measurements such as real power, apparent power, reactive power, phase and energy used by almost any home appliance.
@@ -24,5 +24,33 @@ R1/ (R1 + R2 + R3) = 1/201. Main network peak voltage Vpeak= 1,4 * Vrms = 1,4 * 
 * After that the microcontroller interfaces with the 16 x 2 dot LCD display and shows all desired parameters.
 
 **Precise voltage and current calculations:**
-* Microcontroller reads voltage and current samples every 1 ms using voltage and current sensors. After collecting 40 samples, which means two periods for the 50 Hz, microcontroller calculates the RMS values and the average power. The RMS voltage is calculated by using the equation below. 
+* Microcontroller reads voltage and current samples every 1 ms using voltage and current sensors. After collecting 40 samples, which means two periods for the 50 Hz, microcontroller calculates the RMS values and the average power. The RMS voltage is calculated by using the equation below.     
+![RMS calculation formula](https://github.com/GekoTech/Digital-AC-watt-meter/blob/master/Images/Wiki/RMS%20calc.png)
+The RMS current is also calculated by using the same equation.
+The voltage and the current samples include the phase relation between the voltage and the current. So active (real) AC power which is V * I* cosβ can be achieved by calculating the average power by using the equation below.
+![Average Power calculation](https://github.com/GekoTech/Digital-AC-watt-meter/blob/master/Images/Wiki/Average%20power%20calc.png)
+ 
+Calculated RMS and power values are displayed on the LCD.
 
+**Technical specifications and parts:**
+* Microcontroller - ATmega328P;
+* Voltage and current sensors;
+* Powered from mains network by transformer 230V to 2x6V 1.5VA;
+* Operating Voltage - 5V
+* Input Voltage (recommended) - 7-12V
+* Input Voltage (limit) - 6-20V
+* Digital I/O Pins - 14 (of which 6 provide PWM output)
+* PWM Digital I/O Pins - 6
+* Analog Input Pins - 6
+
+**Features:**
+* Standard 16x2 dot LCD display with backlight;
+* Options can be expanded using shield boards;
+* Voltage and current sensors;
+* Fully compatible with the Arduino IDE.
+
+<img src="https://github.com/GekoTech/Digital-AC-watt-meter/blob/master/Images/Wiki/Danger%20sign.jpg" alt="Warnning" style="height: 2px;"/>
+**WARNING: Using this wattmeter to measure on the mains grid or high voltage sources may kill you if you don’t know what you are doing!**
+
+**Main schematic:**
+![Main schematic](https://github.com/GekoTech/Digital-AC-watt-meter/blob/master/Schematics/Main%20schematic.jpg) 
